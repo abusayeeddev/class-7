@@ -1,0 +1,222 @@
+/* all common css start  */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+a{
+    text-decoration: none;
+}
+ul,
+ol{
+    list-style-type: none;
+
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+
+/* all common css end  */
+
+
+/* -----------------header section part start-----------  */
+
+.headaer{
+    height: 600px;
+    background: url(../image/headercover.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+      
+}
+
+/* menu 1 bar part star */
+.menubar1{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.menu1{
+    width: 100%;
+    background-color: rgba(29, 31, 30, 0.438);
+    padding: 10px;
+    text-align: center;
+    
+
+}
+.menu1 ul li {
+    display: inline-block;
+}
+.menu1 ul li a{
+    padding: 0 15px;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    line-height: 60px;
+    color: #ffff;
+    transition: all linear .4s;
+    position: relative;
+    display: inline-block;
+
+}
+
+.menu1 ul li a:hover{
+    color: aqua;
+}
+
+.menu1 ul li a::before{
+    width: 0%;
+    height: 2px;
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background-color: aqua;
+    content: "";
+    transition: all linear .4s;
+}
+.menu1 ul li a:hover::before{
+    width: 50%;
+}
+
+.menu1 ul li a::after{
+    width: 0%;
+    height: 2px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: aqua;
+    content: "";
+    transition: all linear .4s;
+}
+.menu1 ul li a:hover::after{
+    width: 50%;
+}
+
+
+/* ------------------menu 1 bar part end  */
+
+
+
+
+/*------------------ menu 2 bar part start  */
+
+.menubar2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.menu2{
+    width: 100%;
+    background-color: rgba(29, 31, 30, 0.678);
+    padding: 10px;
+    text-align: center;
+    
+
+}
+.menu2 ul li {
+    display: inline-block;
+}
+
+.menu2 ul li a{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Lato", sans-serif;
+    text-transform: uppercase;
+    padding: 0 15px;
+    line-height: 60px;
+    transition: all linear .4s;
+    color: #ffff;
+    display: inline-block;
+    border-radius: 20px;
+
+}
+
+.menu2 ul li a:hover{
+    background-color: aqua;
+    color: #ffff;
+}
+
+
+/* menu 2 bar part end  */
+
+
+
+
+/* header sector part start  */
+
+.header_sector{
+    height: 440px;
+    background-color: rgba(40, 40, 43, 0.582);
+    text-align: center;
+    align-content: center;
+}
+.headertext{
+    width: 100%;
+    margin: 0 auto;
+
+}
+.headertext h1{
+    font-size: 40px;
+    font-weight: 700;
+    color: #ffff;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+    transition: all linear .4s;
+    border-bottom: 0px aqua solid;
+    border-top: 0px aqua solid;
+       
+}
+
+.headertext h1:hover{
+    border-bottom: 2px aqua solid;
+    border-top: 2px aqua solid;
+}
+
+
+.headertext h1::before{
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: aqua;
+    content: "";
+    left: -55%;
+    top: 50%;
+    transition: all linear .4s;
+
+}
+
+.headertext h1:hover::before{
+    width: 50%;
+}
+
+.headertext h1::after{
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: aqua;
+    content: "";
+    right: -55%;
+    bottom: 50%;
+    transition: all linear .4s;
+
+}
+
+.headertext h1:hover::after{
+    width: 50%;
+}
+
+
+/* header sector part start  */
+
+
+/* -----------------header section part start-----------  */
